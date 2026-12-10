@@ -2,13 +2,13 @@
 
 ## Job to be done
 
-Encode compact generative art parameters into EVM calldata and compare Solana v1 bytes.
+Write `chainId`, `creator` and `message` text as `0x` hex (raw UTF-8 bytes, not ABI-encoded) inside a hashed JSON envelope, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It draws no art.
 
 ## User flow
 
 1. Connect a Wallet Standard wallet or EIP-1193 wallet to identify the creator and inspect v1 support.
 2. Edit the supplied evm example.
-3. Generate a deterministic `txv1-labs/1` artifact with a SHA-256 content digest.
+3. Generate a `txv1-labs/1` artifact with a SHA-256 content digest.
 4. Inspect encoded bytes, predicted v1 parts, and transaction savings over legacy.
 5. Copy or download the artifact for review and later publication.
 
@@ -22,4 +22,4 @@ This release is safe to deploy as a non-custodial generator. It does not claim t
 
 ## Growth loop
 
-Every downloaded artifact includes the product slug and a deterministic content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
+Every downloaded artifact includes the product slug and a SHA-256 content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
